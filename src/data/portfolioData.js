@@ -99,14 +99,14 @@ const portfolioData = {
         "Developed a feature for posting questions and answers using a rich text editor, along with upvoting/downvoting and answer acceptance. Enabled tagging system and advanced search and filter functionalities for better content discoverability. Implemented JWT-based authentication with secure Sign-up, Login, and role-based access (User/Admin). Designed an admin dashboard to view platform statistics and manage users.",
     },
     {
-      link: "#",
+      link: "https://github.com/Princy2512/SwasthBhasha",
       title: "SwasthBhasha",
       tech: "React.js, Node.js, Express.js, MongoDB, HTML, CSS, JavaScript",
       description:
         "Built a multilingual full-stack web app for storing and retrieving categorized medical data across multiple Indian languages. Integrated JWT-based authentication with session handling for secure user access (Sign-up, Login, Logout). Implemented user-generated content submission with automatic translation using the Google Translate API and dynamic storage in MongoDB.",
     },
     {
-      link: "#",
+      link: "https://github.com/Princy2512/FYP",
       title: "Real-Time Digital Logic Gate Detector",
       tech: "YOLOv8, OpenCV, Python, Flask, HTML, CSS, JavaScript",
       description:
