@@ -42,6 +42,7 @@ const portfolioData = {
       { name: "React.js", icon: Layout },
       { name: "Node.js", icon: Server },
       { name: "Express.js", icon: Server },
+      { name: "Flask", icon: Server },
       { name: "REST APIs", icon: Globe },
       { name: "MongoDB", icon: Database },
     ],
@@ -56,6 +57,7 @@ const portfolioData = {
       { name: "Seaborn", icon: Code },
       { name: "Scikit-learn", icon: Code },
       { name: "OpenCV", icon: Code },
+      { name: "YOLOv8", icon: Code },
     ],
     tools: [
       { name: "Git", icon: GitBranch },
@@ -95,6 +97,20 @@ const portfolioData = {
       tech: "React.js, Node.js, Express.js, MongoDB, HTML, CSS, JavaScript",
       description:
         "Developed a feature for posting questions and answers using a rich text editor, along with upvoting/downvoting and answer acceptance. Enabled tagging system and advanced search and filter functionalities for better content discoverability. Implemented JWT-based authentication with secure Sign-up, Login, and role-based access (User/Admin). Designed an admin dashboard to view platform statistics and manage users.",
+    },
+    {
+      link: "#",
+      title: "SwasthBhasha",
+      tech: "React.js, Node.js, Express.js, MongoDB, HTML, CSS, JavaScript",
+      description:
+        "Built a multilingual full-stack web app for storing and retrieving categorized medical data across multiple Indian languages. Integrated JWT-based authentication with session handling for secure user access (Sign-up, Login, Logout). Implemented user-generated content submission with automatic translation using the Google Translate API and dynamic storage in MongoDB.",
+    },
+    {
+      link: "#",
+      title: "Real-Time Digital Logic Gate Detector",
+      tech: "YOLOv8, OpenCV, Python, Flask, HTML, CSS, JavaScript",
+      description:
+        "Developed a real-time YOLOv8-based system to detect and classify 8 types of logic gates from images. Built dataset pipeline with annotation, preprocessing, and model training for accurate detection. Designed a logic-mapping system to convert detections into Boolean expressions with confidence filtering. Deployed using Flask and OpenCV, enabling real-time inference through an interactive web interface.",
     },
   ],
   achievements: [
