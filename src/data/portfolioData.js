@@ -22,7 +22,7 @@ const portfolioData = {
     phone: "+91-9409539059",
     profileImage:
       "https://api.dicebear.com/7.x/avataaars/svg?seed=Princy&backgroundColor=e2e8f0&clothing=blazerAndShirt&eyes=happy&top=shortHairShortFlat&skinColor=light",
-    resumeUrl: "#",
+    resumeUrl: "https://drive.google.com/file/d/1Kn1aINvPQQJBnQYvplsX23xW_D_L5V0Q/view?usp=drivesdk",
     social: {
       linkedin: "https://www.linkedin.com/in/princy-shekhaliya-661b32213/",
       github: "https://github.com/Princy2512",

@@ -53,9 +53,11 @@ const Navbar = () => {
           ))}
           <a
             href={portfolioData.personalInfo.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="px-5 py-2.5 rounded-full text-white text-sm font-semibold bg-blue-600 hover:bg-blue-700 shadow-lg shadow-blue-500/30 transition-all hover:scale-105 active:scale-95 flex items-center gap-2"
           >
-            Download Resume
+            Resume
             <ArrowRight size={16} />
           </a>
         </div>
