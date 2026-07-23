@@ -14,170 +14,128 @@ import {
 
 const portfolioData = {
   personalInfo: {
-    name: "Shubham Shekhaliya",
-    titles: ["Software Engineer", "Backend Devloper", "Java Devloper", "Competitive Programer"],
-    tagline: "Building scalable backend systems and seamless frontend experiences.",
+    name: "Princy Shekhaliya",
+    titles: ["Machine Learning Engineer", "Software Engineer", "Full Stack Developer"],
+    tagline: "Building AI-powered solutions and full-stack applications.",
     location: "Surat, India",
-    email: "shubhamshekhaliya191@gmail.com",
-    phone: "+91-9558351565",
+    email: "princyshekhaliya2512@gmail.com",
+    phone: "+91-9409539059",
     profileImage:
-      "https://api.dicebear.com/7.x/avataaars/svg?seed=Shubham&backgroundColor=e2e8f0&clothing=blazerAndShirt&eyes=happy&top=shortHairShortFlat&skinColor=light",
+      "https://api.dicebear.com/7.x/avataaars/svg?seed=Princy&backgroundColor=e2e8f0&clothing=blazerAndShirt&eyes=happy&top=shortHairShortFlat&skinColor=light",
     resumeUrl: "#",
     social: {
-      linkedin: "https://www.linkedin.com/in/shubham-shekhaliya/",
-      github: "https://github.com/shubham4756",
+      linkedin: "https://www.linkedin.com/in/princy-shekhaliya-661b32213/",
+      github: "https://github.com/Princy2512",
     },
   },
   skills: {
     languages: [
-      { name: "Java", icon: Code },
-      { name: "C++/C", icon: Code },
-      { name: "SQL", icon: Database },
+      { name: "C++", icon: Code },
+      { name: "C", icon: Code },
       { name: "JavaScript", icon: Code },
+      { name: "SQL", icon: Database },
+      { name: "Python", icon: Code },
     ],
-    backend: [
-      { name: "Spring Boot", icon: Server },
-      { name: "Spring Batch", icon: Layers },
-      { name: "Microservices", icon: CheckCircle },
-      { name: "RESTful APIs", icon: Globe },
-      { name: "Hibernate", icon: Database },
-      { name: "Maven/Gradle", icon: Layers },
-    ],
-    frontend: [
+    webDev: [
+      { name: "HTML", icon: Globe },
+      { name: "CSS", icon: Globe },
       { name: "React.js", icon: Layout },
-      { name: "HTML/CSS", icon: Globe },
-      { name: "Vue.js", icon: Layout },
-      { name: "AngularJS", icon: Layout },
-      { name: "VS Code", icon: Terminal },
+      { name: "Node.js", icon: Server },
+      { name: "Express.js", icon: Server },
+      { name: "REST APIs", icon: Globe },
+      { name: "MongoDB", icon: Database },
+    ],
+    dataScience: [
+      { name: "Machine Learning", icon: Cpu },
+      { name: "Statistics", icon: Cpu },
+      { name: "Exploratory Data Analysis", icon: Cpu },
+      { name: "Feature Engineering", icon: Cpu },
+      { name: "NumPy", icon: Code },
+      { name: "Pandas", icon: Code },
+      { name: "Matplotlib", icon: Code },
+      { name: "Seaborn", icon: Code },
+      { name: "Scikit-learn", icon: Code },
+      { name: "OpenCV", icon: Code },
     ],
     tools: [
-      { name: "AWS (S3, SQS)", icon: Cloud },
-      { name: "Git & GitHub", icon: GitBranch },
-      { name: "JIRA", icon: Terminal },
-      { name: "Docker", icon: Layers },
+      { name: "Git", icon: GitBranch },
+      { name: "Visual Studio Code", icon: Terminal },
       { name: "Data Structures", icon: Cpu },
       { name: "Algorithms", icon: Cpu },
+      { name: "OOP", icon: Layout },
+      { name: "DBMS", icon: Database },
     ],
   },
   experience: [
     {
-      company: "Chargebee",
-      role: "Software Development Engineer",
-      period: "Aug 2022 - Current",
-      location: "Bengaluru, India",
+      company: "Zechrome Technologies",
+      role: "Machine Learning Intern",
+      period: "May 2026 - July 2026",
+      location: "",
       description: [
-        "Played a pivotal role in developing the CB Payments product from its early phase, supporting over 12+ million total transactions volume.",
-        "Successfully integrated Adyen, a new payment facilitator, covering onboarding, zero auth, transactions, refunds, disputes, and deposits.",
-        "Managed webhooks for various events, ensuring smooth data state transitions through a state machine mechanism.",
-        "Developed a portal dashboard with interactive graphs using eChart.js and enabled multi-tab functionality.",
-        "Transitioned the entire portal UI from static to dynamic timezone support for microservices synchronization.",
-        "Developed asynchronous data export for deposits, disputes, and transactions as CSV files using Apache Commons and AWS S3.",
-        "Integrated the Online Banking Poland payment method, with one client processing more than 50% of their transactions using it.",
-        "Single-handedly developed a new synchronous payment flow with 3D Secure support to enhance security and reduce fraud risk.",
-        "Upgraded CB Payments' Spring Boot from 2.6.X to 3.3.X for better performance and security, and established a CI/CD pipeline.",
-      ],
-    },
-    {
-      company: "iMocha",
-      role: "Subject Matter Expert (Spring Boot)",
-      period: "Jan 2022 - Jul 2022",
-      location: "Pune, India",
-      description: [
-        "Developed industry-standard Spring Boot projects using MVC architecture and specific library versions.",
-        "Conducted unit testing to assess candidates and created clear Project Requirement Documents.",
-        "Created engaging technical challenges with solutions to assess candidates' skills in data structures and algorithms.",
-      ],
-    },
-    {
-      company: "Mastercard",
-      role: "Software Development Engineer Intern",
-      period: "May 2021 - Jul 2021",
-      location: "Pune, India",
-      description: [
-        "Developed a Spring Batch job using Java and Spring Framework to extract and process data from Excel sheets with Apache POI.",
-        "Ensured data accuracy through validation and performed CRUD operations on a database using JDBC.",
-        "Conducted comprehensive testing with JUnit for quality assurance.",
+        "Developed DataPure, an AI-powered auto-annotation system using YOLOv11 Medium for automatic product detection and annotation from retail shelf images.",
+        "Achieved 95% detection accuracy by training and optimizing custom object detection models.",
+        "Built computer vision solutions for retail shelf analytics, enabling automated product identification and localization.",
+        "Worked on multiple object detection applications, including pepperoni counting on pizzas, shoe brand recognition, and raspberry ripeness detection.",
+        "Leveraged Python, PyTorch, OpenCV, and YOLOv11 to develop scalable and accurate computer vision pipelines.",
       ],
     },
   ],
   projects: [
     {
-      link:"https://github.com/shubham4756/Quiz-Point",
-      title: "Assessment Web Application",
-      tech: "Java, Spring Framework, MongoDB, REST API",
+      link: "https://github.com/Princy2512/FlowSense-AI",
+      title: "FlowSense AI",
+      tech: "React.js, TypeScript, Node.js, Express, Python, LightGBM, XGBoost, CatBoost, Scikit-learn",
       description:
-        "A Portal designed to efficiently manage user and quiz data, aiming to automate the process of quiz management. It provides authenticated users with the capability to create and organize quizzes.",
+        "Built a full-stack traffic demand prediction platform with a modern frontend, REST API, and ML pipeline. Trained an ensemble of LightGBM, XGBoost, and CatBoost, achieving a cross-validated R² score of 0.96 on 77,000+ records. Engineered geospatial and temporal features via geohash decoding and target encoding to improve prediction accuracy.",
     },
     {
-      link:"https://github.com/shubham4756/MyCart",
-      title: "E-Commerce Android Application",
-      tech: "Java, XML, DBMS, Firebase, PayTm",
+      link: "https://github.com/Princy2512/Stackit",
+      title: "Stackit",
+      tech: "React.js, Node.js, Express.js, MongoDB, HTML, CSS, JavaScript",
       description:
-        "An application offers Wishlist, Cart, Rewards, and Order Status features. It utilizes Android Studio, Firebase, and the PayTm Online Payment Gateway for real-time product stock calculations.",
-    },
-    {
-      link:"https://github.com/shubham4756/Document-Scrutiny-System",
-      title: "Document Scrutiny System",
-      tech: "PHP, MySQL, JavaScript, HTML, CSS",
-      description:
-        "Enables organizations to validate user documents for multiple applications while offering users the ability to track their application status. Streamlines communication for efficient verification.",
-    },
-    {
-      link:"https://github.com/shubham4756/Social-Media-Users-Database-Managment-System",
-      title: "Social Media Users Database Managment System",
-      tech: "DBMS, PL/SQL, RDBMS, Java, JDBC",
-      description:
-        "A java menu-driven program of Database Application using JDBC and MYSQL Database For Social Media Use Database.",
+        "Developed a feature for posting questions and answers using a rich text editor, along with upvoting/downvoting and answer acceptance. Enabled tagging system and advanced search and filter functionalities for better content discoverability. Implemented JWT-based authentication with secure Sign-up, Login, and role-based access (User/Admin). Designed an admin dashboard to view platform statistics and manage users.",
     },
   ],
   achievements: [
-    "Rank 7th among all NITs and Rank 1st from NIT, Surat in Codathon - All India Inter NIT Coding Competition 2021.",
-    "Secured Rank 72nd out of 3.5k participate in CodeChef Starters 13 Division 2 (Rated).",
-    "2nd Runner up in SVNIT Tech-Fest Coding Competition.",
-    "Secured 6th position in INCEPTION 4.0 which is an Annual coding competition of NIT-Surat.",
-    "Ranked 297th in Google Kick Start - 2020 Round H.",
-    "Ranked under 300 out of 16000+ participants in Credit Suisse global coding challenge.",
-    "Qualified for Facebook HackerCup-2020 Round 1.",
+    "National Semifinalist in Flipkart Grid 7.0, a pan-India tech challenge organized by Flipkart.",
+    "Finalist in ACM Mirror Challenge 2025, a month-long national coding competition hosted by ACM NIT Surat.",
+    "Secured Rank 18 in the Finals and Rank 33 in the Elimination Round of CodeWars, Mindbend 2025, All India Coding Competition, organized by NIT Surat.",
+    "Qualified among the Top 50 teams across India for DotSlash 8.0, a 30-hour national-level hackathon organized by NIT Surat.",
+    "Achieved Rank 7 in CodeWave, an intra-departmental coding competition conducted by the IEEE Club, SVNIT.",
+    "Secured Rank 19 in ACM Summer Challenge 2024.",
   ],
 
   education: [
     {
       school: "National Institute of Technology (SVNIT - Surat)",
-      degree: "B.Tech in Computer Engineering",
-      year: "Jul 2018 - May 2022",
-      score: "CGPA 8.22",
+      degree: "B.Tech in Electronics and Communication Engineering",
+      year: "Jul 2023 - May 2027",
+      score: "CGPA - 7.53",
+    },
+    {
+      school: "B. H. Kalsariya Science Academy",
+      degree: "PCM",
+      year: "June 2021 - April 2023",
+      score: "12th score-91.08, JEE score-97.09 PR",
     },
   ],
 
   programmingProfiles: [
   {
     platform: "LeetCode",
-    profileUrl: "https://leetcode.com/u/shubham4756/",
-    maxRating: "1770",
-    problemsSolved: "700+"
+    profileUrl: "https://leetcode.com/Princy2512/",
+    problemsSolved: "550+"
   },
   {
-    platform: "Codeforces",
-    profileUrl: "https://codeforces.com/profile/shubh",
-    title: "Specialist",
-    maxRating: "1591"
+    platform: "HackerRank",
+    profileUrl: "https://www.hackerrank.com/profile/princyshekhaliy1",
+    problemsSolved: "100+"
   },
   {
-    platform: "HackerEarth",
-    profileUrl: "https://www.hackerearth.com/@shubham4756/",
-    maxRating: "1683",
-    problemsSolved: "600+"
-  },
-  {
-    platform: "CodeChef",
-    profileUrl: "https://www.codechef.com/users/shubham4756",
-    stars: "4★",
-    maxRating: "1974"
-  },
-  {
-    platform: "GeeksForGeeks",
-    profileUrl: "https://www.geeksforgeeks.org/profile/shubhamshekhaliya",
-    problemsSolved: "200+"
+    platform: "GeeksforGeeks",
+    profileUrl: "https://www.geeksforgeeks.org/user/princyshekhg1ld/",
+    problemsSolved: "35+"
   },
 ],
 

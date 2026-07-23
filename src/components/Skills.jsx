@@ -53,17 +53,17 @@ const Skills = () => {
           direction="left"
         />
         <SkillLane
-          title="Backend Frameworks"
-          skills={portfolioData.skills.backend}
+          title="Web Development"
+          skills={portfolioData.skills.webDev}
           direction="right"
         />
         <SkillLane
-          title="Frontend & Web"
-          skills={portfolioData.skills.frontend}
+          title="Data Science & ML"
+          skills={portfolioData.skills.dataScience}
           direction="left"
         />
         <SkillLane
-          title="DevOps & Tools"
+          title="Tools & Concepts"
           skills={portfolioData.skills.tools}
           direction="right"
         />

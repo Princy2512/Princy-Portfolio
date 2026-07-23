@@ -37,7 +37,7 @@ const Navbar = () => {
           href="#"
           className="text-2xl font-bold tracking-tight text-slate-900 flex items-center gap-1 group"
         >
-          Shubham Shekhaliya
+          {portfolioData.personalInfo.name}
         </a>
 
         <div className="hidden md:flex items-center gap-8">
